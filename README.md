@@ -1,75 +1,87 @@
-Mi-Optimizer Ultimate v9.0 Adaptive Titan
+# MI-OPTIMIZER ULTIMATE V9.0 ADAPTIVE TITAN
 
-Developed by Arda Meçik
-Overview
+**Developed by Arda Meçik**
+**Computer Engineering & Security Solutions**
 
-Mi-Optimizer Ultimate is a high-level system utility developed for Xiaomi MIUI and HyperOS ecosystems. Leveraging the Android Debug Bridge (ADB), this application provides an integrated environment for system debloating, hardware telemetry, and advanced display configurations. It is specifically designed with an Adaptive UI Engine to ensure stability and visibility across varying screen resolutions and hardware environments.
-Technical Core Features
-1. High-Precision Debloater Engine
+---
 
-    Intelligent Component Audit: Categorizes system packages into Safe, Caution, and Risk levels based on their impact on system stability.
+## OVERVIEW
+Mi-Optimizer Ultimate is an enterprise-grade system utility specifically developed for the Xiaomi MIUI and HyperOS ecosystems. This project integrates low-level hardware interaction via ADB with a high-level, adaptive UI architecture. It serves as a centralized command center for deep device optimization, privacy hardening, and display subsystem management.
 
-    Batch Execution: Enables automated uninstallation or reinstallation of multiple system components simultaneously.
+---
 
-    Real-time Verification: Validates the success or failure of each ADB command through a dedicated audit logic.
+## TECHNICAL ARCHITECTURE
+The core engine is built on a multi-threaded architecture to maintain UI responsiveness during high-latency ADB batch operations. The **Adaptive Titan UI Engine** utilizes a dynamic grid system, ensuring that all interface elements scale proportionally based on the parent window's geometry.
 
-2. Adaptive Titan UI (Responsive Design)
+### Key Logic Components:
+* **Bridge Handshake**: Multi-threaded discovery and validation of ADB-enabled hardware.
+* **Batch Execution Engine**: Sequential shell command processing for system package modifications.
+* **Risk Analyzer**: Heuristic classification of system components based on dependency depth.
 
-    Relative Scaling Architecture: Utilizes a dynamic grid and percentage-based scaling system to prevent UI element clipping or overflow on high-DPI displays.
+---
 
-    Dual Localization: Features integrated Turkish and English support with a real-time language switching mechanism.
+## CORE FUNCTIONALITIES
 
-    Professional Audit Console: A terminal-style interface that logs every hardware interaction with timestamped feedback.
+### System Debloater Engine
+* **Intelligent Component Audit**: Analyzes system packages and categorizes them into **Safe**, **Caution**, and **Risk** levels.
+* **Bi-Directional Batching**: Supports mass uninstallation of bloatware and mass restoration of system-critical components.
+* **Search & Filter Logic**: Real-time filtering of tracked Xiaomi system packages for rapid identification.
 
-3. Advanced Hardware & Power Tools
+### Display & Storage Management
+* **DPI Override**: Granular control over the Window Manager (WM) density to optimize screen real estate.
+* **Cache Purge Logic**: Automated removal of hidden .thumbnails and deep application cache directories.
+* **System Integrity**: Integrated factory reset switches for all display and density modifications.
 
-    Storage Optimization: Automated purge logic for deep-hidden system thumbnails and application cache directories.
+### Network Privacy Hardening
+* **DNS Injection**: Deployment of Private DNS (AdGuard) protocol at the system level for non-root ad-blocking.
+* **Privacy Shield**: Mitigates system-level telemetry by leveraging secure network gateways.
 
-    Display Density (DPI) Management: Granular control over the Window Manager (WM) density settings with an integrated factory reset safety protocol.
+---
 
-    Network Privacy Protocol: One-click injection of Private DNS (AdGuard) to establish system-wide ad filtering without requiring root privileges.
+## TECHNOLOGY STACK
 
-4. Hardware Telemetry and Handshake
+| Category | Technology | Purpose |
+| :--- | :--- | :--- |
+| **Language** | Python 3.10+ | Core Application Logic |
+| **Framework** | CustomTkinter | Modern Adaptive GUI Architecture |
+| **Bridge** | ADB (Android Debug Bridge) | Hardware Layer Communication |
+| **Multi-Threading** | Threading / Time | Non-blocking Event Handlers |
+| **Process Control** | Subprocess | Shell Command Execution |
+| **Environment** | OS / Sys | Path Management & Resource Handling |
+| **Packaging** | PyInstaller | Standalone Binary Compilation |
 
-    Automated Device Discovery: Multi-threaded ADB handshake process to detect and link Xiaomi devices.
+---
 
-    Battery Analytics: Real-time monitoring of charge cycle counts and thermal status.
+## SYSTEM TELEMETRY
+The application features a real-time hardware dashboard:
+* **Hardware Identification**: Extraction of Device Model and Firmware Version via ADB.
+* **Power Diagnostics**: Real-time monitoring of Battery Temperature and Charge Cycle counts.
+* **Audit Matrix**: A live terminal-style console log tracking every interaction with the device shell.
 
-    Firmware Reporting: Direct extraction of Android version and hardware model data.
+---
 
-Installation and Deployment
-System Prerequisites
+## BUILD & DEPLOYMENT
 
-    ADB Platform Tools: Ensure ADB is installed and configured in your system environment PATH.
+### Dependencies
+Ensure the following libraries are installed in your environment:
+`pip install customtkinter darkdetect Pillow`
 
-    Hardware Configuration: Enable USB Debugging (and Security Settings for specific Xiaomi models) in Developer Options.
+### Build Instructions
+To compile the source code into a standalone .exe with the integrated icon and dependency collection:
+`pyinstaller --noconfirm --onefile --windowed --name "Mi_Optimizer_Arda_Mecik" --icon "logo.ico" --collect-all customtkinter xiaomi_tool_Arda_Mecik.py`
 
-Execution from Source
-Bash
+---
 
-# Clone the repository
-git clone https://github.com/mecik-arda/Mi-Optimizer-Ultimate.git
+## SECURITY PROTOCOLS
+This software implements strict exception handling for every hardware interaction. The **Audit Matrix** ensures the user is fully aware of every command issued to the device shell. All modifications are fully reversible through the integrated "Restore System" and "DPI Reset" functions.
 
-# Install required dependencies
-pip install customtkinter darkdetect Pillow
+---
 
-# Run the application
-python xiaomi_tool_Arda_Mecik.py
+## CONTACT
+* **GitHub Profile**: [mecik-arda](https://github.com/mecik-arda)
+* **LinkedIn**: [Arda Meçik](https://www.linkedin.com/in/arda-mecik/)
+* **Project Repository**: [Adb-Xiaomi-Toolkit](https://github.com/mecik-arda/Adb-Xiaomi-Toolkit)
 
-Build Instructions (Packaging)
+---
 
-To compile the source code into a standalone Windows executable with the custom icon and dependency embedding:
-Bash
-
-pyinstaller --noconfirm --onefile --windowed --name "Mi_Optimizer_Arda_Mecik" --icon "logo.ico" --collect-all customtkinter xiaomi_tool_Arda_Mecik.py
-
-Security and Integrity
-
-This software is provided for system optimization purposes. Users are advised to utilize the 'Export Audit Report' feature to maintain logs of system modifications. The developer (Arda Meçik) is not liable for data loss resulting from the removal of system-critical components labeled under 'Caution' or 'Risk' categories.
-Contact and Links
-
-    LinkedIn: Arda Meçik
-
-    GitHub Profile: mecik-arda
-
-Optimized for Performance and Security.
+**Developed for System Integrity and Performance Excellence.**
